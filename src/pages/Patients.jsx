@@ -4,7 +4,7 @@ function Patients() {
   const [patients, setPatients] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/patients")
+    fetch("https://hospital-management-system-lk5x.onrender.com/api/patients")
       .then((res) => res.json())
       .then((data) => setPatients(data))
       .catch((err) => console.log(err));
@@ -12,7 +12,7 @@ function Patients() {
 
   const deletePatient = async (id) => {
     try {
-      const response = await fetch(`http://localhost:5000/api/patients/${id}`, {
+      const response = await fetch(`https://hospital-management-system-lk5x.onrender.com/api/patients/${id}`, {
         method: "DELETE",
       });
 

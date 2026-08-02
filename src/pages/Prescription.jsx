@@ -16,7 +16,7 @@ function Prescription() {
   }, []);
 
   const fetchPrescriptions = async () => {
-    const response = await fetch("http://localhost:5000/api/prescriptions");
+    const response = await fetch("https://hospital-management-system-lk5x.onrender.com/api/prescriptions");
     const data = await response.json();
     setPrescriptions(data);
   };
@@ -31,7 +31,7 @@ function Prescription() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const response = await fetch("http://localhost:5000/api/prescriptions", {
+    const response = await fetch("https://hospital-management-system-lk5x.onrender.com/api/prescriptions", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -55,7 +55,7 @@ function Prescription() {
   };
 
   const deletePrescription = async (id) => {
-    await fetch(`http://localhost:5000/api/prescriptions/${id}`, {
+    await fetch(`https://hospital-management-system-lk5x.onrender.com/api/prescriptions/${id}`, {
       method: "DELETE",
     });
 

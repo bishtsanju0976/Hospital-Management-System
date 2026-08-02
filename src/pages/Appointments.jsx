@@ -16,7 +16,7 @@ function Appointments() {
 
   const fetchAppointments = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/appointments");
+      const response = await fetch("https://hospital-management-system-lk5x.onrender.com/api/appointments");
       const data = await response.json();
       setAppointments(data);
     } catch (error) {
@@ -35,7 +35,7 @@ function Appointments() {
     e.preventDefault();
 
     try {
-      const response = await fetch("http://localhost:5000/api/appointments", {
+      const response = await fetch("https://hospital-management-system-lk5x.onrender.com/api/appointments", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -65,7 +65,7 @@ function Appointments() {
 
   const deleteAppointment = async (id) => {
     try {
-      await fetch(`http://localhost:5000/api/appointments/${id}`, {
+      await fetch(`https://hospital-management-system-lk5x.onrender.com/api/appointments/${id}`, {
         method: "DELETE",
       });
 

@@ -16,7 +16,7 @@ function Billing() {
   }, []);
 
   const fetchBills = async () => {
-    const response = await fetch("http://localhost:5000/api/bills");
+    const response = await fetch("https://hospital-management-system-lk5x.onrender.com/api/bills");
     const data = await response.json();
     setBills(data);
   };
@@ -31,7 +31,7 @@ function Billing() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const response = await fetch("http://localhost:5000/api/bills", {
+    const response = await fetch("https://hospital-management-system-lk5x.onrender.com/api/bills", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -55,7 +55,7 @@ function Billing() {
   };
 
   const deleteBill = async (id) => {
-    await fetch(`http://localhost:5000/api/bills/${id}`, {
+    await fetch(`https://hospital-management-system-lk5x.onrender.com/api/bills/${id}`, {
       method: "DELETE",
     });
 
