@@ -1,20 +1,21 @@
 import { Routes, Route } from "react-router-dom";
 
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+
 import Home from "./pages/Home";
 import Doctors from "./pages/Doctors";
 import Patients from "./pages/Patients";
+import Appointments from "./pages/Appointments";
 import AddPatient from "./pages/AddPatient";
 import AddDoctor from "./pages/AddDoctor";
-import Appointments from "./pages/Appointments";
 import Prescription from "./pages/Prescription";
 import Billing from "./pages/Billing";
-
-import "./App.css";
 
 function App() {
   return (
     <>
-    
+      <Navbar />
 
       <Routes>
         <Route path="/" element={<Home />} />
@@ -27,11 +28,9 @@ function App() {
         <Route path="/billing" element={<Billing />} />
       </Routes>
 
-    
+      <Footer />
     </>
   );
 }
 
 export default App;
-
-
